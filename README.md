@@ -2,6 +2,8 @@
 
 I build Ruby libraries, terminal applications and developer tools. My work ranges from wrapping C libraries with FFI to making complex Ruby workflows easier to read and test.
 
+**Currently building [Ratacharm](https://github.com/ichelema/ratacharm)** — a Ruby gem for building terminal apps with Rails-style MVC. Charming handles routes, controllers and background tasks. RatatuiRuby draws the widgets. [Try the quick start](https://github.com/ichelema/ratacharm#quick-start).
+
 ## [NotcursesRuby](https://github.com/ichelema/notcursesruby)
 
 Build terminal applications in Ruby with live charts, images, video and mouse input. I wrapped the Notcurses C API and built an event-driven UI framework on top.
