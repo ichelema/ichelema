@@ -24,7 +24,13 @@ class Login
 end
 ```
 
-[Full login example](https://github.com/ichelema/switchyard#usage) · [Documentation](https://ichelema.github.io/switchyard/) · [RubyGems](https://rubygems.org/gems/switchyard)
+[Website](https://switchyard.it/) · [Full login example](https://github.com/ichelema/switchyard#usage) · [API reference](https://ichelema.github.io/switchyard/) · [RubyGems](https://rubygems.org/gems/switchyard)
+
+## [Worktree Sync (wt)](https://github.com/ichelema/wt)
+
+Keep AI coding agents’ context files in sync across Git worktrees. When you update an untracked `CLAUDE.md`, `handoff.md` or `memory/` directory in one worktree, `wt` uses Unison to sync changes in both directions. Each worktree keeps its own copy.
+
+[Documentation](https://ichelema.github.io/wt/) · [RubyGems](https://rubygems.org/gems/wt-sync)
 
 ## Interests
 
