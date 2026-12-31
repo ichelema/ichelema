@@ -28,6 +28,14 @@ end
 
 [Website](https://switchyard.it/) · [Full login example](https://github.com/ichelema/switchyard#usage) · [API reference](https://ichelema.github.io/switchyard/) · [RubyGems](https://rubygems.org/gems/switchyard)
 
+## [Remit Mappa](https://github.com/ichelema/Remit_Mappa)
+
+Explore planned outages at Italian power plants and on 380 kV and 220 kV transmission lines. I built this web app with Ruby, Roda and Mithril.js to show the same REMIT data across an interactive Mapbox map, charts and tables. Filtering one view updates the others.
+
+[![Watch the Remit Mappa demo on YouTube](https://img.youtube.com/vi/n7fjYR1NtIg/hqdefault.jpg)](https://www.youtube.com/watch?v=n7fjYR1NtIg)
+
+[Watch the demo](https://www.youtube.com/watch?v=n7fjYR1NtIg) · [Source code](https://github.com/ichelema/Remit_Mappa)
+
 ## [Worktree Sync (wt)](https://github.com/ichelema/wt)
 
 Keep AI coding agents’ context files in sync across Git worktrees. When you update an untracked `CLAUDE.md`, `handoff.md` or `memory/` directory in one worktree, `wt` uses Unison to sync changes in both directions. Each worktree keeps its own copy.
