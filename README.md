@@ -34,6 +34,12 @@ Keep AI coding agents’ context files in sync across Git worktrees. When you up
 
 [Documentation](https://ichelema.github.io/wt/) · [RubyGems](https://rubygems.org/gems/wt-sync)
 
+## Open source contributions
+
+[**Termway**](https://github.com/totatake/termway) runs Wayland and X11 applications inside a terminal. I contribute to its Rust renderer and input handling. My changes include [redrawing only the tiles that changed](https://github.com/totatake/termway/pull/8), [using SIMD for alpha conversion](https://github.com/totatake/termway/pull/7) and [adding transparency support for Kitty](https://github.com/totatake/termway/pull/2).
+
+[My Termway pull requests](https://github.com/totatake/termway/pulls?q=is%3Apr+author%3Aichelema)
+
 ## Interests
 
 Terminal graphics · Ruby internals · Functional programming · Linux · Neovim · Photography
